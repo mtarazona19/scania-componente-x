@@ -1,0 +1,5 @@
+* text=auto eol=lf
+artefactos/** -text
+*.parquet binary
+*.joblib binary
+*.pt binary

@@ -1,0 +1,10 @@
+{
+ "contrato.json": "1cd8ed3ec812c1fe12fba8eb1837a1ffd9fa31e0c5aa3460cd5f494207311e69",
+ "modelo.joblib": "a16ae78f8bc2a82e907dea8f6d1b1428d6515f80690fd7905d37d739ea30ef31",
+ "modelos/CNN1D.pt": "934d26c94322f733fa2587f43b8613074ca7da4fc79a9bdcb4b86023de5af605",
+ "modelos/HistGradientBoosting.joblib": "a50829b7bb7de3e2f87385d88ae1d4631b64f8f79242abc4d5da7715df745b79",
+ "modelos/LogisticRegression.joblib": "29bbb9209db663a587cfcc9772086f32e43c0dc02dfaa8f89713091eec1ad0ec",
+ "modelos/LSTM.pt": "0bf97445703e6d25ee478a13cd601c7028f7fdc62b618da8a6eeace4d367c7e4",
+ "preprocesador.joblib": "f39ce762f36b1e4a1e7574c3ccd7b981af82980ba584c364ddb5fb6f268beee0",
+ "referencia_psi.json": "e9b271a16d0071329c52f0246c92fb9b8af6d98a3e065ef6f964dd93ae48b6d2"
+}

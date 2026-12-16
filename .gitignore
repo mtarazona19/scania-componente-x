@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.sqlite
+.pytest_cache/
+train_*.csv
+.streamlit/secrets.toml

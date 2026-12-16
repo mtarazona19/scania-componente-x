@@ -1,0 +1,70 @@
+{
+ "validacion": {
+  "n": 159207,
+  "positivas": 2716,
+  "AP": 0.1005878076790517,
+  "AP_azar": 0.01705955140163435,
+  "ROC_AUC": 0.8162547124134586,
+  "recall": 0.7492636229749632,
+  "precision": 0.04484947326662846,
+  "F1": 0.08463297982948638,
+  "FN": 681,
+  "FP": 43339,
+  "TP": 2035,
+  "TN": 113152,
+  "J": 662451,
+  "J_nunca": 1086400,
+  "J_siempre": 1408419
+ },
+ "prueba_interna": {
+  "n": 154019,
+  "positivas": 2577,
+  "AP": 0.07845628415284497,
+  "AP_azar": 0.01673170193287841,
+  "ROC_AUC": 0.7956829289427736,
+  "recall": 0.7097400077609624,
+  "precision": 0.04271069285197207,
+  "F1": 0.0805726872246696,
+  "FN": 748,
+  "FP": 40994,
+  "TP": 1829,
+  "TN": 110448,
+  "J": 668146,
+  "J_nunca": 1030800,
+  "J_siempre": 1362978
+ },
+ "prueba_oficial": {
+  "n": 4559,
+  "positivas": 113,
+  "AP": 0.07226952918868683,
+  "AP_azar": 0.024786137310813774,
+  "ROC_AUC": 0.6845409416438759,
+  "recall": 0.8053097345132744,
+  "precision": 0.033151183970856105,
+  "F1": 0.06368089573128062,
+  "FN": 22,
+  "FP": 2654,
+  "TP": 91,
+  "TN": 1792,
+  "J": 32686,
+  "J_nunca": 45200,
+  "J_siempre": 40014,
+  "camiones_totales": 5045,
+  "sin_ventana": 486,
+  "positivas_sin_ventana": 3
+ },
+ "por_camion": {
+  "reparados_con_ventana_en_zona": 434,
+  "detectados_en_zona": 335,
+  "anticipacion_mediana": 20.6,
+  "censurados": 3908,
+  "censurados_con_alguna_alerta": 2037,
+  "ventanas_en_alerta": 0.278037125289737
+ },
+ "latencia_ms": {
+  "p50": 23.28825000222423,
+  "p95": 34.24297500187095,
+  "n": 300
+ },
+ "paridad_max": 0.0
+}
