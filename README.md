@@ -7,10 +7,10 @@ Dashboard, API y modelos para anticipar si un camión necesitará reparar el Com
 
 ## Ejecutar en una PC
 
-Requiere Python 3.12. En PowerShell, desde esta carpeta:
+Requiere Python 3.11 (probado con 3.11.9 y 3.12). En PowerShell, desde esta carpeta:
 
 ```powershell
-py -3.12 -m venv .venv
+py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
